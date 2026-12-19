@@ -74,7 +74,7 @@ kmong-9-clinic-sample/            ← 납품 ZIP 구성 (저장소에는 index.h
 - 모션 최소화(`prefers-reduced-motion`) 설정 시 애니메이션 자동 해제
 - 외부 의존성 없음: 폰트는 시스템 폰트(Pretendard 설치 시 우선 적용), 이미지는 CSS·SVG로만 구성
 - OG 썸네일: `og-image.png`(1200×630), `og:image`·`twitter:image` 모두 `https://msking7693.github.io/kmong-9-clinic-sample/og-image.png`를 가리킴
-- (카카오톡은 한 번 캐시된 썸네일이 남을 수 있어, 교체 후에는 카카오 디벨로퍼스 썸네일 캐시 삭제 또는 새 URL로 확인)
+- (카카오톡은 한 번 캐시된 썸네일이 남을 수 있어, 교체 후에는 카카오 개발자 콘솔에서 썸네일 캐시 삭제 또는 새 URL로 확인)
 
 ## 6. 사용 폰트·이미지 라이선스
 
