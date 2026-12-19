@@ -434,14 +434,12 @@ textarea{font-family:inherit;}
 
 /* 결과 패널 (네이비) */
 .calc__result{
-  position:sticky;top:92px;background:var(--navy);color:#fff;border-radius:18px;
+  position:sticky;top:92px;color:#fff;border-radius:18px;
   padding:26px 24px 22px;overflow:hidden;
+  background:
+    radial-gradient(280px 280px at 100% 0%, rgba(143,216,201,.24), transparent 68%),
+    var(--navy);
   box-shadow:0 26px 54px rgba(12,34,54,.24);
-}
-.calc__result::before{
-  content:"";position:absolute;width:280px;height:280px;border-radius:50%;
-  right:-140px;top:-150px;background:radial-gradient(circle, rgba(143,216,201,.24), transparent 68%);
-  pointer-events:none;
 }
 .calc__result > *{position:relative;}
 .calc__res-top{display:flex;align-items:center;justify-content:space-between;gap:10px;}
@@ -1760,7 +1758,7 @@ textarea{font-family:inherit;}
       var calcSection = $('#calculator');
       if (calcSection) calcSection.scrollIntoView({ behavior: 'smooth', block: 'start' });
       var label = TREATMENTS[id] ? TREATMENTS[id].label : '항목';
-      showToast('계산기에 담았습니다', '‘' + label + '’을(를) 예상 견적에 담았습니다. 희망 시간대를 선택해 보세요.', 'success');
+      showToast('계산기에 담았습니다', '‘' + label + '’ 항목을 예상 견적에 담았습니다. 희망 시간대를 선택해 보세요.', 'success');
     });
   });
 
